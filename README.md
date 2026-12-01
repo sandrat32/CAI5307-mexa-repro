@@ -1,2 +1,2 @@
 # CAI5307-mexa-repro
-A simplified
+This project is an independent educational reimplementation inspired by the MEXA paper. It investigates dynamic selection and aggregation of specialized NLP experts in a text-only question-answering setting. The implementation is independently developed and does not use the original MEXA repository. Due to computational and time constraints, the original multimodal expert pool and large-scale benchmark evaluations are replaced with lightweight NLP components and a subset of SQuAD 2.0.
