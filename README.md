@@ -4,7 +4,7 @@ This directory contains the independent Google Colab notebook for the text-only 
 
 ## Files
 
-- `notebooks/MEXA_Expert_Pool_Size_Extension.ipynb` — experiment notebook using `deepset/roberta-base-squad2`.
+- `MEXA_Expert_Pool_Size_Extension.ipynb` — experiment notebook using `deepset/roberta-base-squad2`.
 
 ## Run the experiment in Google Colab
 
